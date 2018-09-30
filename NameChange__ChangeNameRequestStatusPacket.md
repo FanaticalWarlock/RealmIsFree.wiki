@@ -1,4 +1,4 @@
-# **NameChange::ChangeNameRequestStatusPacket : *[NameChange::BaseNameChangePacket](NameChange::BaseNameChangePacket), [BasePacket](BasePacket)***
+# **NameChange::ChangeNameRequestStatusPacket : *[NameChange::BaseNameChangePacket](NameChange__BaseNameChangePacket), [BasePacket](BasePacket)***
 
     ...
 

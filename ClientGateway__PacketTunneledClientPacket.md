@@ -1,4 +1,4 @@
-# **ClientGateway::PacketTunneledClientPacket : *[ClientGateway::BasePacket](ClientGateway::BasePacket)***
+# **ClientGateway::PacketTunneledClientPacket : *[ClientGateway::BasePacket](ClientGateway__BasePacket)***
 
     ...
 

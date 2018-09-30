@@ -1,4 +1,4 @@
-# **EncounterMatchmaking::ClearMatchRequestPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking::BaseMatchmakingPacket), [BasePacket](BasePacket)***
+# **EncounterMatchmaking::ClearMatchRequestPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking__BaseMatchmakingPacket), [BasePacket](BasePacket)***
 
     ...
 

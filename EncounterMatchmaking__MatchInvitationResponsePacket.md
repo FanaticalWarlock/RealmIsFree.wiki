@@ -1,4 +1,4 @@
-# **EncounterMatchmaking::MatchInvitationResponsePacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking::BaseMatchmakingPacket), [BasePacket](BasePacket)***
+# **EncounterMatchmaking::MatchInvitationResponsePacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking__BaseMatchmakingPacket), [BasePacket](BasePacket)***
 
     ...
 

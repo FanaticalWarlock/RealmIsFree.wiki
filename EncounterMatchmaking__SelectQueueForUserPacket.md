@@ -1,4 +1,4 @@
-# **EncounterMatchmaking::SelectQueueForUserPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking::BaseMatchmakingPacket), [BasePacket](BasePacket)***
+# **EncounterMatchmaking::SelectQueueForUserPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking__BaseMatchmakingPacket), [BasePacket](BasePacket)***
 
     ...
 

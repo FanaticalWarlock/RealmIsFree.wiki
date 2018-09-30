@@ -1,4 +1,4 @@
-# **RemoteAssetDelivery::AssetErrorPacket : *[RemoteAssetDelivery::BasePacket](RemoteAssetDelivery::BasePacket)***
+# **RemoteAssetDelivery::AssetErrorPacket : *[RemoteAssetDelivery::BasePacket](RemoteAssetDelivery__BasePacket)***
 
     ...
 

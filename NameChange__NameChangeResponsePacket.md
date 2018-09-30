@@ -1,4 +1,4 @@
-# **NameChange::NameChangeResponsePacket : *[NameChange::BaseNameChangePacket](NameChange::BaseNameChangePacket), [BasePacket](BasePacket)***
+# **NameChange::NameChangeResponsePacket : *[NameChange::BaseNameChangePacket](NameChange__BaseNameChangePacket), [BasePacket](BasePacket)***
 
     ...
 

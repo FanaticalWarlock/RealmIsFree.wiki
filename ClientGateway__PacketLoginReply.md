@@ -1,4 +1,4 @@
-# **ClientGateway::PacketLoginReply : *[ClientGateway::BasePacket](ClientGateway::BasePacket)***
+# **ClientGateway::PacketLoginReply : *[ClientGateway::BasePacket](ClientGateway__BasePacket)***
 
     ...
 

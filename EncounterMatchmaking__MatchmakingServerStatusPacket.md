@@ -1,4 +1,4 @@
-# **EncounterMatchmaking::MatchmakingServerStatusPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking::BaseMatchmakingPacket), [BasePacket](BasePacket)***
+# **EncounterMatchmaking::MatchmakingServerStatusPacket : *[EncounterMatchmaking::BaseMatchmakingPacket](EncounterMatchmaking__BaseMatchmakingPacket), [BasePacket](BasePacket)***
 
     ...
 

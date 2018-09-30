@@ -1,4 +1,4 @@
-# **ClientGateway::PacketClientIsHosted : *[ClientGateway::BasePacket](ClientGateway::BasePacket)***
+# **ClientGateway::PacketClientIsHosted : *[ClientGateway::BasePacket](ClientGateway__BasePacket)***
 
     ...
 

@@ -1,4 +1,4 @@
-# **RemoteAssetDelivery::ManifestCrcRequestPacket : *[RemoteAssetDelivery::BasePacket](RemoteAssetDelivery::BasePacket)***
+# **RemoteAssetDelivery::ManifestCrcRequestPacket : *[RemoteAssetDelivery::BasePacket](RemoteAssetDelivery__BasePacket)***
 
     ...
 

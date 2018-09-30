@@ -1,4 +1,4 @@
-# **ClientGateway::PacketOnlineStatusReply : *[ClientGateway::BasePacket](ClientGateway::BasePacket)***
+# **ClientGateway::PacketOnlineStatusReply : *[ClientGateway::BasePacket](ClientGateway__BasePacket)***
 
     ...
 

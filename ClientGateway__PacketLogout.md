@@ -1,4 +1,4 @@
-# **ClientGateway::PacketLogout : *[ClientGateway::BasePacket](ClientGateway::BasePacket)***
+# **ClientGateway::PacketLogout : *[ClientGateway::BasePacket](ClientGateway__BasePacket)***
 
     ...
 
