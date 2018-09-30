@@ -1211,7 +1211,6 @@ Welcome to the FreeRealms Wiki!
                     <li><a href="PacketInviteAndStartMiniGameStartGamePacket">PacketInviteAndStartMiniGameStartGamePacket</a></li>
                 </ul>
             </details>
-            <li><a href="PacketInviteAndStartMiniGamePacket">PacketInviteAndStartMiniGamePacket</a></li>
             <li><a href="PacketLoadWelcomeScreen">PacketLoadWelcomeScreen</a></li>
             <li><a href="PacketMembershipActivation">PacketMembershipActivation</a></li>
             <li><a href="PacketMembershipSubscriptionInfo">PacketMembershipSubscriptionInfo</a></li>
