@@ -1,7 +1,13 @@
 # **PacketMOTD : *[BasePacket](BasePacket)***
 
-    ...
-
+   ### **C++ Structure**
+```c++
+struct PacketMOTD
+{
+ const SoeUtil::StringFixed<512>;
+ const SoeUtil::StringFixed<512>;
+};
+```
 ## **Details**
 
 * Op Code: 87
