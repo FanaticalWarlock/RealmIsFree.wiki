@@ -4,7 +4,7 @@
 
 ## **Details**
 
-* Op Code: ...
+* Op Code: 193
 * Direction: ...
 
 ## **Structure**
