@@ -5,13 +5,12 @@
 ## **Details**
 
 * Op Code: 0
-* Direction: Bidirectional
-
+* Direction: Both
 ## **Structure**
 
 Field Type|Field Length|Field Name|Comments
 :--------:|:----------:|:--------:|:-------
-short     |2           | PacketID  |...     
+Short     |2           | PacketID  |...     
 
 
 
