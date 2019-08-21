@@ -4,7 +4,7 @@
 
 ## **Details**
 
-* Op Code:72
+* Op Code: 72
 * Direction: ...
 
 ## **Structure**
