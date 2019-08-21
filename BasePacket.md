@@ -5,10 +5,10 @@
 ## **Details**
 
 * Op Code: 0
-* Direction: ...
+* Direction: Bidirectional
 
 ## **Structure**
 
 Field Type|Field Length|Field Name|Comments
 :--------:|:----------:|:--------:|:-------
-...       |...         |...       |...     
+short     |2           | Op-code  |...     
