@@ -4,7 +4,7 @@
 
 ## **Details**
 
-* Op Code: ...
+* Op Code: 36
 * Direction: ...
 
 ## **Structure**
