@@ -1,6 +1,13 @@
 # **BasePacket**
 
-    ...
+   
+### **C++ Structure**
+```c++
+struct BasePacket
+{
+  short PacketID {0};
+};
+```
 
 ## **Details**
 
@@ -13,11 +20,3 @@ Field Type|Field Length|Field Name|Comments
 Short     |2           | PacketID  |...     
 
 
-
-### **C++ Structure**
-```c++
-struct BasePacket
-{
-  short PacketID {0};
-};
-```
