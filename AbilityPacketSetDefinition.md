@@ -4,7 +4,7 @@
 
 ## **Details**
 
-* Op Code: 12
+* Op Code: 5
 * Direction: ...
 
 ## **Structure**
