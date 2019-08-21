@@ -4,7 +4,7 @@
 
 ## **Details**
 
-* Op Code: ...
+* Op Code: 133
 * Direction: ...
 
 ## **Structure**
