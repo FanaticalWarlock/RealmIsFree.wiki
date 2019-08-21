@@ -11,7 +11,7 @@
 
 Field Type|Field Length|Field Name|Comments
 :--------:|:----------:|:--------:|:-------
-short     |2           | Op-code  |...     
+short     |2           | PacketID  |...     
 
 
 
