@@ -10,7 +10,6 @@ struct BasePacket
 ```
 
 ## **Details**
-
 * Op Code: 0
 * Direction: Both
 ## **Structure**
