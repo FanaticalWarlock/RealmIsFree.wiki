@@ -11,4 +11,4 @@
 
 Field Type|Field Length|Field Name|Comments
 :--------:|:----------:|:--------:|:-------
-...       |...         |...       |...     
+bool      |...         |isloggedin|not used     
